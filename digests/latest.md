@@ -1,59 +1,60 @@
-# NanoClaw Radar - 2026-11-28
+# NanoClaw Radar - 2026-11-29
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31172⭐ total)
-- **✨ 6 new notable repositories** - EL4CTEO/fast-anything (4640⭐), nexu-io/opengame (2819⭐), DeadInternetStudios/100x-engineer-skill (1560⭐), erkamyaman/safe-anything (847⭐), w01fb0ss/PiBot (704⭐), qianyiai/KuroCat (1918⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31186⭐ total)
+- **✨ 5 new notable repositories** - nexu-io/opengame (3333⭐), DeadInternetStudios/100x-engineer-skill (2183⭐), clipy-recorder/clipy (896⭐), erkamyaman/safe-anything (863⭐), Moh4696/inkworks-skill (624⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31172 stars
+- ⭐ 31186 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1912 stars
+- ⭐ 1913 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 157379 stars
+- ⭐ 157478 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 120340 stars
+- ⭐ 120589 stars
 
 ## 🔌 MCP 生态
 
-- **w01fb0ss/PiBot** - Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi. (704⭐)
-- **qianyiai/KuroCat** - KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫 (1918⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (40241⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7426⭐)
-- **cloudflare/mcp** - MCP server for the Cloudflare API (1200⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (40285⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7429⭐)
+- **cloudflare/mcp** - MCP server for the Cloudflare API (1207⭐)
+- **TensorBlock/awesome-mcp-servers** - A comprehensive collection of Model Context Protocol (MCP) servers (1180⭐)
+- **apify/apify-mcp-server** - The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store. (18405⭐)
 
 ## 📈 趋势
 
-1. **EL4CTEO/fast-anything** - 4640⭐
-   Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
-2. **nexu-io/opengame** - 2819⭐
+1. **nexu-io/opengame** - 3333⭐
    The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
-3. **DeadInternetStudios/100x-engineer-skill** - 1560⭐
+2. **DeadInternetStudios/100x-engineer-skill** - 2183⭐
    100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
-4. **erkamyaman/safe-anything** - 847⭐
+3. **clipy-recorder/clipy** - 896⭐
+   The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.
+4. **erkamyaman/safe-anything** - 863⭐
    Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.
-5. **w01fb0ss/PiBot** - 704⭐
-   Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.
-6. **qianyiai/KuroCat** - 1918⭐
-   KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫
+5. **EL4CTEO/shrink-anything** - 437⭐
+   Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.
+6. **Moh4696/inkworks-skill** - 624⭐
+   Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
 
 ## 💬 社区动态
 
 ### Hacker News
 
-- [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html) - 396 points
-- [Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/) - 84 points
+- [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp) - 76 points
+- [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/) - 58 points
+- [Evidence Claude silently degrades output, instructed to hide it from the user](https://twitter.com/nixonist/status/2126542374914650114) - 53 points
 
 ---
 
