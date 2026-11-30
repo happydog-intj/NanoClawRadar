@@ -1,60 +1,61 @@
-# NanoClaw Radar - 2026-11-29
+# NanoClaw Radar - 2026-11-30
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31186⭐ total)
-- **✨ 5 new notable repositories** - nexu-io/opengame (3333⭐), DeadInternetStudios/100x-engineer-skill (2183⭐), clipy-recorder/clipy (896⭐), erkamyaman/safe-anything (863⭐), Moh4696/inkworks-skill (624⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31187⭐ total)
+- **✨ 4 new notable repositories** - nexu-io/opengame (4081⭐), DeadInternetStudios/100x-engineer-skill (2825⭐), Moh4696/inkworks-skill (687⭐), erkamyaman/rea-games (594⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31186 stars
+- ⭐ 31187 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1913 stars
+- ⭐ 1916 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 157478 stars
+- ⭐ 157630 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 120589 stars
+- ⭐ 120867 stars
 
 ## 🔌 MCP 生态
 
-- **microsoft/playwright-mcp** - Playwright MCP server (40285⭐)
+- **CodeGeek04/agent-desktop-fleet** - Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console (227⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (40351⭐)
 - **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7429⭐)
-- **cloudflare/mcp** - MCP server for the Cloudflare API (1207⭐)
-- **TensorBlock/awesome-mcp-servers** - A comprehensive collection of Model Context Protocol (MCP) servers (1180⭐)
-- **apify/apify-mcp-server** - The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store. (18405⭐)
+- **cloudflare/mcp** - MCP server for the Cloudflare API (1215⭐)
+- **TensorBlock/awesome-mcp-servers** - A comprehensive collection of Model Context Protocol (MCP) servers (1190⭐)
 
 ## 📈 趋势
 
-1. **nexu-io/opengame** - 3333⭐
-   The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
-2. **DeadInternetStudios/100x-engineer-skill** - 2183⭐
+1. **nexu-io/opengame** - 4081⭐
+   The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
+2. **DeadInternetStudios/100x-engineer-skill** - 2825⭐
    100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
-3. **clipy-recorder/clipy** - 896⭐
-   The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.
-4. **erkamyaman/safe-anything** - 863⭐
-   Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.
-5. **EL4CTEO/shrink-anything** - 437⭐
+3. **EL4CTEO/shrink-anything** - 470⭐
    Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.
-6. **Moh4696/inkworks-skill** - 624⭐
+4. **matheusmongarde/garimpo** - 327⭐
+   Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).
+5. **CodeGeek04/agent-desktop-fleet** - 227⭐
+   Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console
+6. **Moh4696/inkworks-skill** - 687⭐
    Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
+7. **erkamyaman/rea-games** - 594⭐
+   Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.
 
 ## 💬 社区动态
 
 ### Hacker News
 
-- [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp) - 76 points
-- [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/) - 58 points
-- [Evidence Claude silently degrades output, instructed to hide it from the user](https://twitter.com/nixonist/status/2126542374914650114) - 53 points
+- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) - 993 points
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) - 510 points
 
 ---
 
