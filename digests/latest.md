@@ -1,61 +1,63 @@
-# NanoClaw Radar - 2026-11-30
+# NanoClaw Radar - 2026-12-02
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31187⭐ total)
-- **✨ 4 new notable repositories** - nexu-io/opengame (4081⭐), DeadInternetStudios/100x-engineer-skill (2825⭐), Moh4696/inkworks-skill (687⭐), erkamyaman/rea-games (594⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31200⭐ total)
+- **✨ 5 new notable repositories** - nexu-io/opengame (4654⭐), sherwinvishesh/clara (599⭐), mocasus/unprompted (508⭐), Moh4696/inkworks-skill (760⭐), erkamyaman/rea-games (636⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31187 stars
+- ⭐ 31200 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1916 stars
+- ⭐ 1917 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 157630 stars
+- ⭐ 157814 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 120867 stars
+- ⭐ 121233 stars
 
 ## 🔌 MCP 生态
 
-- **CodeGeek04/agent-desktop-fleet** - Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console (227⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (40351⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7429⭐)
-- **cloudflare/mcp** - MCP server for the Cloudflare API (1215⭐)
-- **TensorBlock/awesome-mcp-servers** - A comprehensive collection of Model Context Protocol (MCP) servers (1190⭐)
+- **sherwinvishesh/clara** - Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP. (599⭐)
+- **mocasus/unprompted** - Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server. (508⭐)
+- **CodeGeek04/agent-desktop-fleet** - Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console (249⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (40401⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7436⭐)
 
 ## 📈 趋势
 
-1. **nexu-io/opengame** - 4081⭐
+1. **nexu-io/opengame** - 4654⭐
    The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
-2. **DeadInternetStudios/100x-engineer-skill** - 2825⭐
-   100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
-3. **EL4CTEO/shrink-anything** - 470⭐
-   Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.
-4. **matheusmongarde/garimpo** - 327⭐
-   Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).
-5. **CodeGeek04/agent-desktop-fleet** - 227⭐
+2. **sherwinvishesh/clara** - 599⭐
+   Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
+3. **mocasus/unprompted** - 508⭐
+   Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.
+4. **itsthecsguy/ratchet** - 345⭐
+   Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
+5. **CodeGeek04/agent-desktop-fleet** - 249⭐
    Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console
-6. **Moh4696/inkworks-skill** - 687⭐
+6. **Moh4696/inkworks-skill** - 760⭐
    Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
-7. **erkamyaman/rea-games** - 594⭐
+7. **erkamyaman/rea-games** - 636⭐
    Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.
+8. **univzy/whatsrust** - 112⭐
+   WhatsRust is an async Rust library for the WhatsApp Web multi-device protocol
 
 ## 💬 社区动态
 
 ### Hacker News
 
-- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) - 993 points
-- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) - 510 points
+- [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) - 361 points
+- [Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](https://gomodel.enterpilot.io/) - 60 points
 
 ---
 
