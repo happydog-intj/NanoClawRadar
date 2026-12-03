@@ -1,63 +1,58 @@
-# NanoClaw Radar - 2026-12-02
+# NanoClaw Radar - 2026-12-03
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31200⭐ total)
-- **✨ 5 new notable repositories** - nexu-io/opengame (4654⭐), sherwinvishesh/clara (599⭐), mocasus/unprompted (508⭐), Moh4696/inkworks-skill (760⭐), erkamyaman/rea-games (636⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31207⭐ total)
+- **✨ 3 new notable repositories** - wrong-nebula/forma (2387⭐), sherwinvishesh/clara (786⭐), mocasus/unprompted (538⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31200 stars
+- ⭐ 31207 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1917 stars
+- ⭐ 1920 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 157814 stars
+- ⭐ 157955 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 121233 stars
+- ⭐ 121467 stars
 
 ## 🔌 MCP 生态
 
-- **sherwinvishesh/clara** - Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP. (599⭐)
-- **mocasus/unprompted** - Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server. (508⭐)
-- **CodeGeek04/agent-desktop-fleet** - Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console (249⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (40401⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7436⭐)
+- **wrong-nebula/forma** - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (2387⭐)
+- **sherwinvishesh/clara** - Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP. (786⭐)
+- **mocasus/unprompted** - Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server. (538⭐)
+- **lumtekvn/lumreels** - Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents. (428⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (40459⭐)
 
 ## 📈 趋势
 
-1. **nexu-io/opengame** - 4654⭐
-   The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
-2. **sherwinvishesh/clara** - 599⭐
+1. **wrong-nebula/forma** - 2387⭐
+   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+2. **sherwinvishesh/clara** - 786⭐
    Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
-3. **mocasus/unprompted** - 508⭐
+3. **mocasus/unprompted** - 538⭐
    Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.
-4. **itsthecsguy/ratchet** - 345⭐
+4. **lumtekvn/lumreels** - 428⭐
+   Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.
+5. **itsthecsguy/ratchet** - 375⭐
    Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
-5. **CodeGeek04/agent-desktop-fleet** - 249⭐
-   Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console
-6. **Moh4696/inkworks-skill** - 760⭐
-   Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
-7. **erkamyaman/rea-games** - 636⭐
-   Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.
-8. **univzy/whatsrust** - 112⭐
+6. **JamesDimachkie/make-the-film** - 363⭐
+   Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief
+7. **xuliang2024/wechat-notify-agent** - 258⭐
+   企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway
+8. **matheusmongarde/zapflow** - 290⭐
+   🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.
+9. **univzy/whatsrust** - 112⭐
    WhatsRust is an async Rust library for the WhatsApp Web multi-device protocol
-
-## 💬 社区动态
-
-### Hacker News
-
-- [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) - 361 points
-- [Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](https://gomodel.enterpilot.io/) - 60 points
 
 ---
 
