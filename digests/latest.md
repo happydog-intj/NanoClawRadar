@@ -1,67 +1,67 @@
-# NanoClaw Radar - 2026-12-05
+# NanoClaw Radar - 2026-12-06
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31213⭐ total)
-- **✨ 5 new notable repositories** - wrong-nebula/forma (9142⭐), okimesem1983/blender-ai-mcp-addon (717⭐), mocasus/unprompted (670⭐), JamesDimachkie/make-the-film (563⭐), xuliang2024/wechat-notify-agent (504⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31220⭐ total)
+- **✨ 5 new notable repositories** - wrong-nebula/forma (10899⭐), okimesem1983/blender-ai-mcp-addon (1475⭐), mocasus/unprompted (697⭐), JamesDimachkie/make-the-film (636⭐), xuliang2024/wechat-notify-agent (508⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31213 stars
+- ⭐ 31220 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1923 stars
+- ⭐ 1927 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 158205 stars
+- ⭐ 158316 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 121833 stars
+- ⭐ 121966 stars
 
 ## 🔌 MCP 生态
 
-- **wrong-nebula/forma** - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (9142⭐)
-- **okimesem1983/blender-ai-mcp-addon** - AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. (717⭐)
-- **mocasus/unprompted** - Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server. (670⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (40558⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7453⭐)
+- **wrong-nebula/forma** - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (10899⭐)
+- **okimesem1983/blender-ai-mcp-addon** - AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. (1475⭐)
+- **mocasus/unprompted** - Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server. (697⭐)
+- **xintu1314/screenbench** - Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity. (266⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (40603⭐)
 
 ## 📈 趋势
 
-1. **wrong-nebula/forma** - 9142⭐
+1. **wrong-nebula/forma** - 10899⭐
    A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
-2. **okimesem1983/blender-ai-mcp-addon** - 717⭐
+2. **okimesem1983/blender-ai-mcp-addon** - 1475⭐
    AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.
-3. **mocasus/unprompted** - 670⭐
+3. **mocasus/unprompted** - 697⭐
    Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.
-4. **itsthecsguy/ratchet** - 421⭐
-   Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
-5. **matheusmongarde/zapflow** - 374⭐
+4. **matheusmongarde/zapflow** - 395⭐
    🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.
-6. **JamesDimachkie/make-the-film** - 563⭐
+5. **HKUDS/Game-Anything** - 282⭐
+   Game-Anything: Play Games. Learn Anything
+6. **JamesDimachkie/make-the-film** - 636⭐
    Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief
-7. **xuliang2024/wechat-notify-agent** - 504⭐
+7. **xuliang2024/wechat-notify-agent** - 508⭐
    企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway
-8. **StarKnightt/golden-line** - 285⭐
+8. **StarKnightt/golden-line** - 309⭐
    An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next.
-9. **univzy/whatsrust** - 112⭐
+9. **xintu1314/screenbench** - 266⭐
+   Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.
+10. **univzy/whatsrust** - 108⭐
    WhatsRust is an async Rust library for the WhatsApp Web multi-device protocol
-10. **Oiltheexemplify/ai-crypto-signals** - 180⭐
-   AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.
 
 ## 💬 社区动态
 
 ### Hacker News
 
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) - 392 points
-- [Claude refuses to share information on Dario Amodei's wife](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/) - 119 points
+- [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone) - 289 points
+- [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/) - 115 points
 
 ---
 
