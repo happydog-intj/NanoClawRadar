@@ -1,58 +1,58 @@
-# NanoClaw Radar - 2026-12-07
+# NanoClaw Radar - 2026-12-08
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31228⭐ total)
-- **✨ 5 new notable repositories** - wrong-nebula/sculta (12581⭐), HKUDS/Game-Anything (2219⭐), EL4CTEO/rust-blender-mcp (683⭐), sidharthrajaram/walle (525⭐), sarvarbekabdupattoyev/dictator-win (819⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31234⭐ total)
+- **✨ 5 new notable repositories** - wrong-nebula/sculta (13771⭐), HKUDS/Game-Anything (3492⭐), EL4CTEO/rust-blender-mcp (983⭐), sidharthrajaram/walle (576⭐), sarvarbekabdupattoyev/dictator-win (818⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31228 stars
+- ⭐ 31234 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1929 stars
+- ⭐ 1930 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 158429 stars
+- ⭐ 158514 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 122138 stars
+- ⭐ 122245 stars
 
 ## 🔌 MCP 生态
 
-- **wrong-nebula/sculta** - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (12581⭐)
-- **EL4CTEO/rust-blender-mcp** - Blender MCP, in Rust. 20x faster tool calls. (683⭐)
-- **xintu1314/screenbench** - Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity. (282⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (40689⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7459⭐)
+- **wrong-nebula/sculta** - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server (13771⭐)
+- **EL4CTEO/rust-blender-mcp** - Blender MCP, in Rust. 20x faster tool calls. (983⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (40781⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7466⭐)
+- **TensorBlock/awesome-mcp-servers** - A comprehensive collection of Model Context Protocol (MCP) servers (1274⭐)
 
 ## 📈 趋势
 
-1. **wrong-nebula/sculta** - 12581⭐
-   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
-2. **HKUDS/Game-Anything** - 2219⭐
+1. **wrong-nebula/sculta** - 13771⭐
+   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+2. **HKUDS/Game-Anything** - 3492⭐
    Game-Anything: Play Games. Learn Anything
-3. **EL4CTEO/rust-blender-mcp** - 683⭐
+3. **EL4CTEO/rust-blender-mcp** - 983⭐
    Blender MCP, in Rust. 20x faster tool calls.
-4. **matheusmongarde/zapflow** - 429⭐
+4. **matheusmongarde/zapflow** - 465⭐
    🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.
-5. **nazribenla/jastxmarket** - 220⭐
-   JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.
-6. **sidharthrajaram/walle** - 525⭐
+5. **NVlabs/nanolize** - 416⭐
+   Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
+6. **sidharthrajaram/walle** - 576⭐
    Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.
-7. **xuliang2024/wechat-notify-agent** - 493⭐
-   企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway
-8. **sakuraoxo-clio/weiyu-vibevideo-skills** - 293⭐
+7. **sakuraoxo-clio/weiyu-vibevideo-skills** - 418⭐
    喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
-9. **xintu1314/screenbench** - 282⭐
-   Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.
+8. **boracomet/go-anything** - 306⭐
+   Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
+9. **mocasus/relay-hub** - 337⭐
+   Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord
 10. **univzy/whatsrust** - 108⭐
    WhatsRust is an async Rust library for the WhatsApp Web multi-device protocol
 
@@ -60,7 +60,8 @@ Persistent Context Across Sessions for Every Agent –  Captures everything your
 
 ### Hacker News
 
-- [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495) - 565 points
+- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) - 423 points
+- [Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code](https://getfrostbyte.dev/?via=hn) - 52 points
 
 ---
 
