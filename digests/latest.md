@@ -1,67 +1,68 @@
-# NanoClaw Radar - 2026-12-08
+# NanoClaw Radar - 2026-12-09
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31234⭐ total)
-- **✨ 5 new notable repositories** - wrong-nebula/sculta (13771⭐), HKUDS/Game-Anything (3492⭐), EL4CTEO/rust-blender-mcp (983⭐), sidharthrajaram/walle (576⭐), sarvarbekabdupattoyev/dictator-win (818⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31246⭐ total)
+- **✨ 6 new notable repositories** - wrong-nebula/sculta (15797⭐), HKUDS/Game-Anything (4627⭐), EL4CTEO/rust-blender-mcp (1151⭐), NVlabs/nanolize (700⭐), erkamyaman/sleepytoken (526⭐), sarvarbekabdupattoyev/dictator-win (821⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31234 stars
+- ⭐ 31246 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1930 stars
+- ⭐ 1931 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 158514 stars
+- ⭐ 158681 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 122245 stars
+- ⭐ 122364 stars
 
 ## 🔌 MCP 生态
 
-- **wrong-nebula/sculta** - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server (13771⭐)
-- **EL4CTEO/rust-blender-mcp** - Blender MCP, in Rust. 20x faster tool calls. (983⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (40781⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7466⭐)
-- **TensorBlock/awesome-mcp-servers** - A comprehensive collection of Model Context Protocol (MCP) servers (1274⭐)
+- **wrong-nebula/sculta** - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server (15797⭐)
+- **EL4CTEO/rust-blender-mcp** - Blender MCP, in Rust. 20x faster tool calls. (1151⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (40831⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7467⭐)
+- **TensorBlock/awesome-mcp-servers** - A comprehensive collection of Model Context Protocol (MCP) servers (1283⭐)
 
 ## 📈 趋势
 
-1. **wrong-nebula/sculta** - 13771⭐
+1. **wrong-nebula/sculta** - 15797⭐
    A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-2. **HKUDS/Game-Anything** - 3492⭐
+2. **HKUDS/Game-Anything** - 4627⭐
    Game-Anything: Play Games. Learn Anything
-3. **EL4CTEO/rust-blender-mcp** - 983⭐
+3. **EL4CTEO/rust-blender-mcp** - 1151⭐
    Blender MCP, in Rust. 20x faster tool calls.
-4. **matheusmongarde/zapflow** - 465⭐
-   🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.
-5. **NVlabs/nanolize** - 416⭐
+4. **NVlabs/nanolize** - 700⭐
    Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
-6. **sidharthrajaram/walle** - 576⭐
-   Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.
-7. **sakuraoxo-clio/weiyu-vibevideo-skills** - 418⭐
+5. **erkamyaman/sleepytoken** - 526⭐
+   Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+6. **sakuraoxo-clio/weiyu-vibevideo-skills** - 447⭐
    喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
-8. **boracomet/go-anything** - 306⭐
+7. **boracomet/go-anything** - 365⭐
    Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
-9. **mocasus/relay-hub** - 337⭐
+8. **matheusmongarde/zapflow** - 498⭐
+   🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.
+9. **mocasus/relay-hub** - 341⭐
    Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord
-10. **univzy/whatsrust** - 108⭐
-   WhatsRust is an async Rust library for the WhatsApp Web multi-device protocol
+10. **sarvarbekabdupattoyev/dictator-win** - 821⭐
+   Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.
 
 ## 💬 社区动态
 
 ### Hacker News
 
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) - 423 points
-- [Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code](https://getfrostbyte.dev/?via=hn) - 52 points
+- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) - 236 points
+- [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868) - 219 points
+- [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o) - 194 points
 
 ---
 
