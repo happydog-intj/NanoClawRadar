@@ -1,68 +1,67 @@
-# NanoClaw Radar - 2026-12-09
+# NanoClaw Radar - 2026-12-11
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31246⭐ total)
-- **✨ 6 new notable repositories** - wrong-nebula/sculta (15797⭐), HKUDS/Game-Anything (4627⭐), EL4CTEO/rust-blender-mcp (1151⭐), NVlabs/nanolize (700⭐), erkamyaman/sleepytoken (526⭐), sarvarbekabdupattoyev/dictator-win (821⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31255⭐ total)
+- **✨ 3 new notable repositories** - HKUDS/Game-Anything (5799⭐), NVlabs/nanolize (867⭐), erkamyaman/sleepytoken (731⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31246 stars
+- ⭐ 31255 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1931 stars
+- ⭐ 1934 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 158681 stars
+- ⭐ 158876 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 122364 stars
+- ⭐ 122506 stars
 
 ## 🔌 MCP 生态
 
-- **wrong-nebula/sculta** - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server (15797⭐)
-- **EL4CTEO/rust-blender-mcp** - Blender MCP, in Rust. 20x faster tool calls. (1151⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (40831⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7467⭐)
-- **TensorBlock/awesome-mcp-servers** - A comprehensive collection of Model Context Protocol (MCP) servers (1283⭐)
+- **mingzi206-gh/GemBridge** - Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up. (340⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (40888⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7472⭐)
+- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1297⭐)
+- **cloudflare/mcp** - MCP server for the Cloudflare API (1254⭐)
 
 ## 📈 趋势
 
-1. **wrong-nebula/sculta** - 15797⭐
-   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-2. **HKUDS/Game-Anything** - 4627⭐
+1. **HKUDS/Game-Anything** - 5799⭐
    Game-Anything: Play Games. Learn Anything
-3. **EL4CTEO/rust-blender-mcp** - 1151⭐
-   Blender MCP, in Rust. 20x faster tool calls.
-4. **NVlabs/nanolize** - 700⭐
+2. **NVlabs/nanolize** - 867⭐
    Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
-5. **erkamyaman/sleepytoken** - 526⭐
+3. **erkamyaman/sleepytoken** - 731⭐
    Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
-6. **sakuraoxo-clio/weiyu-vibevideo-skills** - 447⭐
+4. **mingzi206-gh/GemBridge** - 340⭐
+   Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.
+5. **michaelheina/threejs-cinematic-skill-for-agents** - 248⭐
+   Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.
+6. **sakuraoxo-clio/weiyu-vibevideo-skills** - 476⭐
    喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
-7. **boracomet/go-anything** - 365⭐
-   Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
-8. **matheusmongarde/zapflow** - 498⭐
-   🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.
-9. **mocasus/relay-hub** - 341⭐
+7. **agnogad/ohmyrust** - 435⭐
+   AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
+8. **DrCintas/quantum-safe** - 313⭐
+   Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.
+9. **mocasus/relay-hub** - 343⭐
    Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord
-10. **sarvarbekabdupattoyev/dictator-win** - 821⭐
-   Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.
+10. **Oiltheexemplify/ai-crypto-signals** - 171⭐
+   AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.
 
 ## 💬 社区动态
 
 ### Hacker News
 
-- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) - 236 points
-- [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868) - 219 points
-- [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o) - 194 points
+- [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/) - 191 points
+- [Claude likes to silently change your contracts](https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165) - 85 points
 
 ---
 
