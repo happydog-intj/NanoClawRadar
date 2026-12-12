@@ -2,57 +2,57 @@
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31260⭐ total)
-- **✨ 5 new notable repositories** - HKUDS/Game-Anything (6220⭐), erkamyaman/sleepytoken (936⭐), warpdotdev/open-factory-spec (693⭐), papapitufo/atlas (579⭐), sakuraoxo-clio/weiyu-vibevideo-skills (503⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31267⭐ total)
+- **✨ 6 new notable repositories** - HKUDS/Game-Anything (6481⭐), warpdotdev/open-factory-spec (1063⭐), erkamyaman/sleepytoken (1063⭐), papapitufo/atlas (689⭐), sakuraoxo-clio/weiyu-vibevideo-skills (508⭐), agnogad/ohmyrust (508⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31260 stars
+- ⭐ 31267 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1935 stars
+- ⭐ 1937 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 159011 stars
+- ⭐ 159086 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 122607 stars
+- ⭐ 122713 stars
 
 ## 🔌 MCP 生态
 
-- **mingzi206-gh/GemBridge** - Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up. (387⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (40922⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7477⭐)
-- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1316⭐)
-- **cloudflare/mcp** - MCP server for the Cloudflare API (1257⭐)
+- **mingzi206-gh/GemBridge** - Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up. (478⭐)
+- **hejingzhouai/geminidock** - GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI (412⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (40959⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7478⭐)
+- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1319⭐)
 
 ## 📈 趋势
 
-1. **HKUDS/Game-Anything** - 6220⭐
+1. **HKUDS/Game-Anything** - 6481⭐
    Game-Anything: Play Games. Learn Anything
-2. **erkamyaman/sleepytoken** - 936⭐
-   Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
-3. **warpdotdev/open-factory-spec** - 693⭐
+2. **warpdotdev/open-factory-spec** - 1063⭐
    Open Factory Spec is an open, declarative specification for building software factories.
-4. **mingzi206-gh/GemBridge** - 387⭐
+3. **erkamyaman/sleepytoken** - 1063⭐
+   Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+4. **mingzi206-gh/GemBridge** - 478⭐
    Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.
-5. **machina-exm/machinas-ugc-studio** - 243⭐
-   Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)
-6. **papapitufo/atlas** - 579⭐
+5. **gogoymh/ontology-anything** - 366⭐
+   Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
+6. **papapitufo/atlas** - 689⭐
    Claude Code plugin: see a codebase as nested boxes, and what changed
-7. **sakuraoxo-clio/weiyu-vibevideo-skills** - 503⭐
+7. **sakuraoxo-clio/weiyu-vibevideo-skills** - 508⭐
    喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
-8. **agnogad/ohmyrust** - 490⭐
+8. **agnogad/ohmyrust** - 508⭐
    AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
-9. **DrCintas/quantum-safe** - 318⭐
-   Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.
+9. **hejingzhouai/geminidock** - 412⭐
+   GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
 10. **mocasus/relay-hub** - 343⭐
    Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord
 
@@ -60,9 +60,8 @@ Persistent Context Across Sessions for Every Agent –  Captures everything your
 
 ### Hacker News
 
-- [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658) - 515 points
-- [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885) - 324 points
-- [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) - 201 points
+- [Show HN: No Slop UI](https://no-slop-ui.dev/) - 78 points
+- [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing) - 53 points
 
 ---
 
