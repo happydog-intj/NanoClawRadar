@@ -1,58 +1,58 @@
-# NanoClaw Radar - 2026-12-12
+# NanoClaw Radar - 2026-12-13
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31267⭐ total)
-- **✨ 6 new notable repositories** - HKUDS/Game-Anything (6481⭐), warpdotdev/open-factory-spec (1063⭐), erkamyaman/sleepytoken (1063⭐), papapitufo/atlas (689⭐), sakuraoxo-clio/weiyu-vibevideo-skills (508⭐), agnogad/ohmyrust (508⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31276⭐ total)
+- **✨ 7 new notable repositories** - HKUDS/Game-Anything (7014⭐), warpdotdev/open-factory-spec (1235⭐), erkamyaman/sleepytoken (1211⭐), mingzi206-gh/GemBridge (581⭐), gogoymh/ontology-anything (533⭐), papapitufo/atlas (744⭐), hejingzhouai/geminidock (679⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31267 stars
+- ⭐ 31276 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1937 stars
+- ⭐ 1938 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 159086 stars
+- ⭐ 159173 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 122713 stars
+- ⭐ 122807 stars
 
 ## 🔌 MCP 生态
 
-- **mingzi206-gh/GemBridge** - Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up. (478⭐)
-- **hejingzhouai/geminidock** - GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI (412⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (40959⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7478⭐)
-- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1319⭐)
+- **mingzi206-gh/GemBridge** - Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up. (581⭐)
+- **hejingzhouai/geminidock** - GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI (679⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (40991⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7483⭐)
+- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1338⭐)
 
 ## 📈 趋势
 
-1. **HKUDS/Game-Anything** - 6481⭐
+1. **HKUDS/Game-Anything** - 7014⭐
    Game-Anything: Play Games. Learn Anything
-2. **warpdotdev/open-factory-spec** - 1063⭐
+2. **warpdotdev/open-factory-spec** - 1235⭐
    Open Factory Spec is an open, declarative specification for building software factories.
-3. **erkamyaman/sleepytoken** - 1063⭐
+3. **erkamyaman/sleepytoken** - 1211⭐
    Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
-4. **mingzi206-gh/GemBridge** - 478⭐
+4. **mingzi206-gh/GemBridge** - 581⭐
    Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.
-5. **gogoymh/ontology-anything** - 366⭐
+5. **gogoymh/ontology-anything** - 533⭐
    Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
-6. **papapitufo/atlas** - 689⭐
+6. **papapitufo/atlas** - 744⭐
    Claude Code plugin: see a codebase as nested boxes, and what changed
-7. **sakuraoxo-clio/weiyu-vibevideo-skills** - 508⭐
-   喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
-8. **agnogad/ohmyrust** - 508⭐
-   AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
-9. **hejingzhouai/geminidock** - 412⭐
+7. **hejingzhouai/geminidock** - 679⭐
    GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
+8. **kaomei/explainer-video** - 420⭐
+   Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
+9. **bubugx/lumo** - 267⭐
+   Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署
 10. **mocasus/relay-hub** - 343⭐
    Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord
 
@@ -60,8 +60,7 @@ Persistent Context Across Sessions for Every Agent –  Captures everything your
 
 ### Hacker News
 
-- [Show HN: No Slop UI](https://no-slop-ui.dev/) - 78 points
-- [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing) - 53 points
+- [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud) - 86 points
 
 ---
 
