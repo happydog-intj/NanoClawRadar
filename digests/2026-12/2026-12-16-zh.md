@@ -2,14 +2,14 @@
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31298⭐ total)
-- **✨ 5 new notable repositories** - warpdotdev/open-factory-spec (1416⭐), future-agi/omega (908⭐), O2eg/prompt-and-agent-engineering (776⭐), hejingzhouai/geminidock (807⭐), Intelfy-Co/virality-skills (550⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31302⭐ total)
+- **✨ 6 new notable repositories** - warpdotdev/open-factory-spec (1456⭐), future-agi/omega (1380⭐), O2eg/prompt-and-agent-engineering (844⭐), hejingzhouai/geminidock (839⭐), Intelfy-Co/virality-skills (573⭐), icodehq/icode-dive (501⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31298 stars
+- ⭐ 31302 stars
 
 ## 🧠 Claude 生态
 
@@ -19,42 +19,42 @@ Claude Agent SDK
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 159408 stars
+- ⭐ 159478 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 123042 stars
+- ⭐ 123124 stars
 
 ## 🔌 MCP 生态
 
-- **HyunSeob/droidpod** - Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root. (389⭐)
-- **hejingzhouai/geminidock** - GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI (807⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (41094⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7497⭐)
-- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1370⭐)
+- **HyunSeob/droidpod** - Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root. (443⭐)
+- **hejingzhouai/geminidock** - GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI (839⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (41127⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7498⭐)
+- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1376⭐)
 
 ## 📈 趋势
 
-1. **warpdotdev/open-factory-spec** - 1416⭐
+1. **warpdotdev/open-factory-spec** - 1456⭐
    Open Factory Spec is an open, declarative specification for building software factories.
-2. **future-agi/omega** - 908⭐
+2. **future-agi/omega** - 1380⭐
    Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)
-3. **O2eg/prompt-and-agent-engineering** - 776⭐
+3. **O2eg/prompt-and-agent-engineering** - 844⭐
    A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.
-4. **HyunSeob/droidpod** - 389⭐
+4. **HyunSeob/droidpod** - 443⭐
    Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.
-5. **priyankavergadia/fde-cookbook** - 301⭐
+5. **priyankavergadia/fde-cookbook** - 317⭐
    How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.
-6. **hejingzhouai/geminidock** - 807⭐
+6. **hejingzhouai/geminidock** - 839⭐
    GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
-7. **Intelfy-Co/virality-skills** - 550⭐
+7. **Intelfy-Co/virality-skills** - 573⭐
    Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.
-8. **A7s-AI/a7s-builder** - 139⭐
-   Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)
-9. **springwall/mini-game-video-skill** - 137⭐
-   为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse、Google Antigravity。
-10. **oil-oil/xhs-check** - 131⭐
-   小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit skill
+8. **icodehq/icode-dive** - 501⭐
+   Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.
+9. **nexu-io/opendesign-tv** - 254⭐
+   🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
+10. **crispens/fanqiecli** - 241⭐
+   🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader
 
 ---
 
