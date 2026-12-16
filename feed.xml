@@ -4,10 +4,22 @@
         <description><![CDATA[Daily tracking of NanoClaw ecosystem and AI agent developments]]></description>
         <link>https://happydog-intj.github.io/nanoclaw-radar</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 04:18:50 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 03:22:46 GMT</lastBuildDate>
         <atom:link href="https://happydog-intj.github.io/nanoclaw-radar/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 15 Dec 2026 04:18:50 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 03:22:46 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[NanoClaw Radar - 2026-12-16]]></title>
+            <description><![CDATA[# NanoClaw Radar - 2026-12-16
+
+## 🌟 Highlights
+
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31298⭐ total)
+- **✨ 5 new notable repositories** - warpdotdev/open-factory-spec (1416⭐), future-agi/omega (908⭐), O2eg/prompt-and-agent-enginee...]]></description>
+            <link>https://happydog-intj.github.io/nanoclaw-radar/2026-12-16.html</link>
+            <guid isPermaLink="true">https://happydog-intj.github.io/nanoclaw-radar/2026-12-16.html</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[NanoClaw Radar - 2026-12-15]]></title>
             <description><![CDATA[# NanoClaw Radar - 2026-12-15
@@ -361,18 +373,6 @@
             <link>https://happydog-intj.github.io/nanoclaw-radar/2026-11-14.html</link>
             <guid isPermaLink="true">https://happydog-intj.github.io/nanoclaw-radar/2026-11-14.html</guid>
             <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[NanoClaw Radar - 2026-11-13]]></title>
-            <description><![CDATA[# NanoClaw Radar - 2026-11-13
-
-## 🌟 Highlights
-
-- **🚀 nanoclaw trending** - A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has memory, scheduled jobs, and runs directly on Anthropic's Agents SDK gained 0 stars this week (31113⭐ total)
-- **✨ 4 new notable repositories** - agentes-chat/agentes-chat (1297⭐), dabingfy-dot/solo-to-team-skills (839⭐), alexeyw/lot-map (692⭐), DIYgod/pinky (20...]]></description>
-            <link>https://happydog-intj.github.io/nanoclaw-radar/2026-11-13.html</link>
-            <guid isPermaLink="true">https://happydog-intj.github.io/nanoclaw-radar/2026-11-13.html</guid>
-            <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
