@@ -1,65 +1,58 @@
-# NanoClaw Radar - 2026-12-18
+# NanoClaw Radar - 2026-12-19
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31309⭐ total)
-- **✨ 5 new notable repositories** - nexu-io/opentv (1368⭐), A7s-AI/a7s-builder (565⭐), hejingzhouai/geminidock (902⭐), TiElixir/blender-anything (785⭐), Intelfy-Co/virality-skills (599⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31319⭐ total)
+- **✨ 6 new notable repositories** - nexu-io/opentv (1568⭐), A7s-AI/a7s-builder (643⭐), rustyardorg/rustyard (526⭐), TiElixir/blender-anything (951⭐), hejingzhouai/geminidock (920⭐), xuliang2024/lowb (696⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31309 stars
+- ⭐ 31319 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1946 stars
+- ⭐ 1947 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 159575 stars
+- ⭐ 159709 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 123307 stars
+- ⭐ 123410 stars
 
 ## 🔌 MCP 生态
 
-- **rustyardorg/rustyard** - Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry. (309⭐)
-- **hejingzhouai/geminidock** - GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI (902⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (41206⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7510⭐)
-- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1389⭐)
+- **rustyardorg/rustyard** - Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. (526⭐)
+- **hejingzhouai/geminidock** - GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI (920⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (41229⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7514⭐)
+- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1391⭐)
 
 ## 📈 趋势
 
-1. **nexu-io/opentv** - 1368⭐
+1. **nexu-io/opentv** - 1568⭐
    🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
-2. **A7s-AI/a7s-builder** - 565⭐
+2. **A7s-AI/a7s-builder** - 643⭐
    Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)
-3. **priyankavergadia/fde-cookbook** - 337⭐
-   How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.
-4. **rustyardorg/rustyard** - 309⭐
-   Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.
-5. **witnesstodark/broken-sky** - 215⭐
+3. **rustyardorg/rustyard** - 526⭐
+   Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
+4. **witnesstodark/broken-sky** - 235⭐
    World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.
-6. **hejingzhouai/geminidock** - 902⭐
-   GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
-7. **TiElixir/blender-anything** - 785⭐
+5. **DrHazemAli/well-architected** - 194⭐
+   Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover design, verification and operation through regional failure, data corruption, overload and compromised identity.
+6. **TiElixir/blender-anything** - 951⭐
    Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
-8. **Intelfy-Co/virality-skills** - 599⭐
-   Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.
-9. **openwaka/openwaka** - 253⭐
+7. **hejingzhouai/geminidock** - 920⭐
+   GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
+8. **xuliang2024/lowb** - 696⭐
+   AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.
+9. **openwaka/openwaka** - 263⭐
    Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
-
-## 💬 社区动态
-
-### Hacker News
-
-- [Claude Conjectures](https://www.anthropic.com/conjectures) - 634 points
-- [Show HN: Whiteboard (YC W26) – code review for the 10k-line PR](https://whiteboard.build/) - 56 points
 
 ---
 
