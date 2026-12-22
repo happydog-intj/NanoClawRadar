@@ -1,9 +1,9 @@
-# NanoClaw Radar - 2026-12-21
+# NanoClaw Radar - 2026-12-22
 
 ## 🌟 今日亮点
 
 - **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31334⭐ total)
-- **✨ 8 new notable repositories** - Bndrwe/bob (2734⭐), nexu-io/opentv (1968⭐), Sudhendra/pretrain-index (1588⭐), rustyardorg/rustyard (1031⭐), A7s-AI/a7s-builder (762⭐), TiElixir/blender-anything (1812⭐), xuliang2024/lowb (877⭐), getcheap-dev/get-cheap-claude (660⭐)
+- **✨ 5 new notable repositories** - Bndrwe/bob (2964⭐), Sudhendra/pretrain-index (1718⭐), TiElixir/blender-anything (1939⭐), xuliang2024/lowb (997⭐), icodehq/icode-dive (602⭐)
 
 ## 🤖 NanoClaw 生态
 
@@ -15,48 +15,54 @@ Your own always-on AI assistant: self-hosted, open source, lightweight. Each age
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1948 stars
-
-### getcheap-dev/get-cheap-claude
-Claude API 中转测评｜AI中转站分组对比
-- ⭐ 660 stars
+- ⭐ 1952 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 160003 stars
+- ⭐ 160105 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 123699 stars
+- ⭐ 123821 stars
 
 ## 🔌 MCP 生态
 
-- **Sudhendra/pretrain-index** - Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (1588⭐)
-- **rustyardorg/rustyard** - Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. (1031⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (41304⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7529⭐)
+- **Sudhendra/pretrain-index** - Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (1718⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (41336⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7530⭐)
 - **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1496⭐)
+- **cloudflare/mcp** - MCP server for the Cloudflare API (1299⭐)
 
 ## 📈 趋势
 
-1. **Bndrwe/bob** - 2734⭐
-   3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.
-2. **nexu-io/opentv** - 1968⭐
-   🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
-3. **Sudhendra/pretrain-index** - 1588⭐
+1. **Bndrwe/bob** - 2964⭐
+   A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
+2. **Sudhendra/pretrain-index** - 1718⭐
    Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
-4. **rustyardorg/rustyard** - 1031⭐
-   Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
-5. **A7s-AI/a7s-builder** - 762⭐
-   Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)
-6. **TiElixir/blender-anything** - 1812⭐
+3. **bharinosha/t3code** - 393⭐
+   t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds.
+4. **khang99kl/orca** - 392⭐
+   orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.
+5. **witnesstodark/broken-sky** - 305⭐
+   World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.
+6. **TiElixir/blender-anything** - 1939⭐
    Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
-7. **xuliang2024/lowb** - 877⭐
+7. **xuliang2024/lowb** - 997⭐
    AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.
-8. **getcheap-dev/get-cheap-claude** - 660⭐
-   Claude API 中转测评｜AI中转站分组对比
-9. **openwaka/openwaka** - 281⭐
-   Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
+8. **icodehq/icode-dive** - 602⭐
+   Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.
+9. **binkljinokef/rea** - 394⭐
+   rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports.
+
+## 💬 社区动态
+
+### Hacker News
+
+- [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) - 1249 points
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) - 1246 points
+- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) - 778 points
+- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) - 619 points
+- [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse) - 118 points
 
 ---
 
