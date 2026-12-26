@@ -1,15 +1,15 @@
-# NanoClaw Radar - 2026-12-25
+# NanoClaw Radar - 2026-12-26
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31353⭐ total)
-- **✨ 5 new notable repositories** - Bndrwe/bob (4015⭐), Sudhendra/pretrain-index (1805⭐), thom-heinrich/piratecontextprotocol (843⭐), khang99kl/orca (513⭐), adaptyteam/paywall-expert (1180⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31350⭐ total)
+- **✨ 4 new notable repositories** - Sudhendra/pretrain-index (1815⭐), pingdotgg/t3os (1151⭐), thom-heinrich/piratecontextprotocol (1018⭐), adaptyteam/paywall-expert (1212⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31353 stars
+- ⭐ 31350 stars
 
 ## 🧠 Claude 生态
 
@@ -19,42 +19,50 @@ Claude Agent SDK
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 160415 stars
+- ⭐ 160528 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 124103 stars
+- ⭐ 124208 stars
 
 ## 🔌 MCP 生态
 
-- **Sudhendra/pretrain-index** - Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (1805⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (41454⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7546⭐)
-- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1516⭐)
-- **cloudflare/mcp** - MCP server for the Cloudflare API (1311⭐)
+- **Sudhendra/pretrain-index** - Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (1815⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (41487⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7547⭐)
+- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1521⭐)
+- **cloudflare/mcp** - MCP server for the Cloudflare API (1315⭐)
 
 ## 📈 趋势
 
-1. **Bndrwe/bob** - 4015⭐
-   A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.
-2. **Sudhendra/pretrain-index** - 1805⭐
+1. **Sudhendra/pretrain-index** - 1815⭐
    Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
-3. **thom-heinrich/piratecontextprotocol** - 843⭐
+2. **pingdotgg/t3os** - 1151⭐
+   An OS for your agents. Pretty sloppy. Early alpha. Be careful.
+3. **thom-heinrich/piratecontextprotocol** - 1018⭐
    A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.
-4. **khang99kl/orca** - 513⭐
-   orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.
-5. **bharinosha/t3code** - 461⭐
-   t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds.
-6. **adaptyteam/paywall-expert** - 1180⭐
-   Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
-7. **DanteboIz420/immersive-section-skill** - 311⭐
-   Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.
-8. **Hajimi0721owo/HachiMic** - 294⭐
+4. **danielwh2/dormer** - 433⭐
+   A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.
+5. **Hajimi0721owo/HachiMic** - 324⭐
    哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice
-9. **repodebughub84/pydantic-ai** - 263⭐
+6. **adaptyteam/paywall-expert** - 1212⭐
+   Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
+7. **cscsearching/ai-api-price-calculator** - 341⭐
+   中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。
+8. **aimrdy/dotta-experiments** - 336⭐
+   A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.
+9. **repodebughub84/pydantic-ai** - 348⭐
    Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.
-10. **jyotisidorov/haystack-ai** - 260⭐
+10. **jyotisidorov/haystack-ai** - 346⭐
    Haystack AI is a desktop search tool that indexes your local documents and email so you can find anything with a plain-language query.
+
+## 💬 社区动态
+
+### Hacker News
+
+- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) - 334 points
+- [How Google builds a data center supply chain AI platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/) - 76 points
+- [Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/) - 59 points
 
 ---
 
