@@ -1,68 +1,66 @@
-# NanoClaw Radar - 2026-12-26
+# NanoClaw Radar - 2026-12-27
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31350⭐ total)
-- **✨ 4 new notable repositories** - Sudhendra/pretrain-index (1815⭐), pingdotgg/t3os (1151⭐), thom-heinrich/piratecontextprotocol (1018⭐), adaptyteam/paywall-expert (1212⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31352⭐ total)
+- **✨ 4 new notable repositories** - pingdotgg/t3os (1541⭐), superdesk-one/superdesk (1372⭐), thom-heinrich/piratecontextprotocol (1141⭐), adaptyteam/paywall-expert (1229⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31350 stars
+- ⭐ 31352 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1960 stars
+- ⭐ 1964 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 160528 stars
+- ⭐ 160643 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 124208 stars
+- ⭐ 124303 stars
 
 ## 🔌 MCP 生态
 
-- **Sudhendra/pretrain-index** - Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (1815⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (41487⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7547⭐)
-- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1521⭐)
-- **cloudflare/mcp** - MCP server for the Cloudflare API (1315⭐)
+- **superdesk-one/superdesk** - AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts (1372⭐)
+- **realMatthewhsu/folkbench-mcp** - Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。 (370⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (41520⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7552⭐)
+- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1528⭐)
 
 ## 📈 趋势
 
-1. **Sudhendra/pretrain-index** - 1815⭐
-   Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
-2. **pingdotgg/t3os** - 1151⭐
+1. **pingdotgg/t3os** - 1541⭐
    An OS for your agents. Pretty sloppy. Early alpha. Be careful.
-3. **thom-heinrich/piratecontextprotocol** - 1018⭐
+2. **superdesk-one/superdesk** - 1372⭐
+   AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts
+3. **thom-heinrich/piratecontextprotocol** - 1141⭐
    A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.
-4. **danielwh2/dormer** - 433⭐
+4. **danielwh2/dormer** - 461⭐
    A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.
-5. **Hajimi0721owo/HachiMic** - 324⭐
+5. **Hajimi0721owo/HachiMic** - 361⭐
    哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice
-6. **adaptyteam/paywall-expert** - 1212⭐
+6. **adaptyteam/paywall-expert** - 1229⭐
    Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
-7. **cscsearching/ai-api-price-calculator** - 341⭐
+7. **cscsearching/ai-api-price-calculator** - 473⭐
    中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。
-8. **aimrdy/dotta-experiments** - 336⭐
+8. **aimrdy/dotta-experiments** - 384⭐
    A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.
-9. **repodebughub84/pydantic-ai** - 348⭐
-   Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.
-10. **jyotisidorov/haystack-ai** - 346⭐
-   Haystack AI is a desktop search tool that indexes your local documents and email so you can find anything with a plain-language query.
+9. **realMatthewhsu/folkbench-mcp** - 370⭐
+   Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。
+10. **Miuhome/palia-script** - 283⭐
+   Automate Palia farming, crafting, gathering cycles with configurable speed and start/stop hotkeys.
 
 ## 💬 社区动态
 
 ### Hacker News
 
-- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) - 334 points
-- [How Google builds a data center supply chain AI platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/) - 76 points
-- [Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/) - 59 points
+- [Ask HN: What skills do you want to develop or improve in 2027?](https://news.ycombinator.com/item?id=51067587) - 52 points
 
 ---
 
