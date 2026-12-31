@@ -1,66 +1,68 @@
-# NanoClaw Radar - 2026-12-30
+# NanoClaw Radar - 2026-12-31
 
 ## 🌟 今日亮点
 
-- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31373⭐ total)
-- **✨ 6 new notable repositories** - andrew-babo/gflow4ai (2118⭐), sherwinvishesh/bungee (855⭐), LiteLoaderCC/LiteloaderCC (3306⭐), AgentlyLabs/OpenFactory (1297⭐), adaptyteam/paywall-expert (1276⭐), Motionsites-AI/cinematic-scroll (565⭐)
+- **🚀 nanoclaw trending** - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. gained 0 stars this week (31383⭐ total)
+- **✨ 7 new notable repositories** - DeadInternetStudios/wet-pixels (3533⭐), andrew-babo/gflow4ai (2151⭐), colombo-77/Trapman (1180⭐), xraymemory/shrooms.md (961⭐), AgentlyLabs/OpenFactory (1456⭐), adaptyteam/paywall-expert (1283⭐), Motionsites-AI/cinematic-scroll (651⭐)
 
 ## 🤖 NanoClaw 生态
 
 ### qwibitai/nanoclaw
 Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- ⭐ 31373 stars
+- ⭐ 31383 stars
 
 ## 🧠 Claude 生态
 
 ### anthropics/claude-agent-sdk
 Claude Agent SDK
-- ⭐ 1984 stars
+- ⭐ 1985 stars
 
 ### anthropics/claude-code
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- ⭐ 160986 stars
+- ⭐ 161090 stars
 
 ### thedotmack/claude-mem
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- ⭐ 124626 stars
+- ⭐ 124764 stars
 
 ## 🔌 MCP 生态
 
-- **andrew-babo/gflow4ai** - GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. (2118⭐)
-- **microsoft/playwright-mcp** - Playwright MCP server (41680⭐)
-- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7573⭐)
-- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1555⭐)
-- **cloudflare/mcp** - MCP server for the Cloudflare API (1333⭐)
+- **andrew-babo/gflow4ai** - GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. (2151⭐)
+- **microsoft/playwright-mcp** - Playwright MCP server (41716⭐)
+- **BrowserMCP/mcp** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser (7575⭐)
+- **TensorBlock/awesome-mcp-servers** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock. (1561⭐)
+- **cloudflare/mcp** - MCP server for the Cloudflare API (1334⭐)
 
 ## 📈 趋势
 
-1. **andrew-babo/gflow4ai** - 2118⭐
+1. **DeadInternetStudios/wet-pixels** - 3533⭐
+   Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+2. **andrew-babo/gflow4ai** - 2151⭐
    GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
-2. **sherwinvishesh/bungee** - 855⭐
-   The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.
-3. **danielwh2/dormer** - 492⭐
-   A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.
-4. **colombo-77/Trapman** - 406⭐
+3. **colombo-77/Trapman** - 1180⭐
    Endless honeypot maze for AI attack agents
-5. **HHAKOBIAN/claudus** - 316⭐
-   A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once
-6. **LiteLoaderCC/LiteloaderCC** - 3306⭐
-   轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
-7. **AgentlyLabs/OpenFactory** - 1297⭐
+4. **xraymemory/shrooms.md** - 961⭐
+   LOG IN, TURN ON, FREAK OUT
+5. **bikinmotion/bloodmotion** - 436⭐
+   Hyperframes alternative, written in blood language, HTML to video engine, without a browser
+6. **AgentlyLabs/OpenFactory** - 1456⭐
    The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.
-8. **adaptyteam/paywall-expert** - 1276⭐
+7. **adaptyteam/paywall-expert** - 1283⭐
    Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
-9. **Motionsites-AI/cinematic-scroll** - 565⭐
+8. **Motionsites-AI/cinematic-scroll** - 651⭐
    Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.
-10. **TeleKoala/awesome-telegram** - 112⭐
+9. **TeleKoala/awesome-telegram** - 109⭐
    🐨 Curated lists of the best Telegram bots, channels, groups, sticker and emoji packs, sorted by topic. Human-reviewed and refreshed every week.
+10. **Miuhome/palia-script** - 283⭐
+   Automate Palia farming, crafting, gathering cycles with configurable speed and start/stop hotkeys.
 
 ## 💬 社区动态
 
 ### Hacker News
 
-- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) - 962 points
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) - 956 points
+- [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing) - 72 points
+- [Anthropic Claude Desktop Privacy Class Action](https://www.hallattorneys.com/anthropic) - 62 points
 
 ---
 
